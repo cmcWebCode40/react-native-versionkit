@@ -1,6 +1,6 @@
 {
   "name": "react-native-versionkit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A lightweight React Native SDK for displaying app version badges and changelogs. Supports Expo and bare React Native.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",

@@ -81,6 +81,11 @@
     "react": "*",
     "react-native": "*"
   },
+  "peerDependenciesMeta": {
+    "expo-constants": {
+      "optional": true
+    }
+  },
   "workspaces": [
     "example"
   ],

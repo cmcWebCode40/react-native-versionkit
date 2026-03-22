@@ -1,7 +1,6 @@
 import { useMemo } from 'react';
 import {
   getVersion,
-  formatVersion,
   parseVersion,
 } from '../utils/getVersion';
 import type { UseAppVersionReturn } from '../types';
